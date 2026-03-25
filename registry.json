@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updated": "2026-03-25",
+  "modules": [
+    {
+      "name": "notes",
+      "repo": "julian-yzli/mc-module-notes",
+      "version": "0.1.0",
+      "description": "Markdown notes with tags, pins, project links",
+      "icon": "StickyNote",
+      "depends_on": ["core"],
+      "status": "stable"
+    },
+    {
+      "name": "projects-clients",
+      "repo": "julian-yzli/mc-module-projects",
+      "version": "0.1.0",
+      "description": "Client & project management with ChromaDB namespace",
+      "icon": "Briefcase",
+      "depends_on": ["core"],
+      "python_deps": ["chromadb"],
+      "status": "stable"
+    }
+  ]
+}
